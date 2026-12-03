@@ -1,0 +1,2 @@
+# Private-Limited-Company-Registration-in-India-Process-Documents-and-Compliance
+The basic requirements to register a Private Limited Company in India are: The presentation will discuss the minimum requirements for directors and shareholders, the criteria for resident directors, how to select a company name and the requirements for a registered office. Phone : 8696625625  Email : help@taxzex Website: https://www.taxzex.com
